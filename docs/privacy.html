@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KeyPilot 键鼠代驾 · 隐私政策</title>
+<style>
+  :root{
+    --bg:#0b0f14; --panel:#121821; --line:#1f2a36;
+    --text:#dfe7ef; --dim:#8b9aab; --accent:#3fa9f5;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    line-height:1.9; font-size:16px;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:72px 24px 96px;}
+  header{border-bottom:1px solid var(--line); padding-bottom:28px; margin-bottom:40px;}
+  .kicker{color:var(--accent); font-size:13px; letter-spacing:.18em; text-transform:uppercase; margin-bottom:14px;}
+  h1{font-size:32px; line-height:1.3; margin:0 0 14px; font-weight:700; letter-spacing:-.01em;}
+  .meta{color:var(--dim); font-size:14px;}
+  h2{font-size:19px; margin:44px 0 12px; font-weight:600; color:#fff; letter-spacing:-.01em;}
+  h2 span{color:var(--accent); font-weight:500; margin-right:8px;}
+  p{margin:0 0 14px; color:var(--text);}
+  ul{margin:0 0 14px; padding-left:20px;}
+  li{margin-bottom:8px; color:var(--text);}
+  .card{background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:22px 24px; margin:22px 0;}
+  .card p:last-child{margin-bottom:0;}
+  strong{color:#fff; font-weight:600;}
+  code{background:#0f1620; border:1px solid var(--line); border-radius:5px; padding:1px 6px; font-size:14px; color:#8fd0ff;}
+  footer{margin-top:56px; padding-top:24px; border-top:1px solid var(--line); color:var(--dim); font-size:13px;}
+  a{color:var(--accent); text-decoration:none; border-bottom:1px solid rgba(63,169,245,.35);}
+  a:hover{border-bottom-color:var(--accent);}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="kicker">Privacy Policy</div>
+    <h1>KeyPilot 键鼠代驾 隐私政策</h1>
+    <div class="meta">适用版本：1.0.0 ｜ 生效日期：2026 年 12 月 19 日 ｜ 适用平台：Windows（pc）</div>
+  </header>
+
+  <div class="card">
+    <p><strong>一句话说明：KeyPilot 全部在你的本机运行，不联网、不收集、不上传任何数据。</strong></p>
+    <p>KeyPilot 是一个本机桌面自动化工具，通过在用户自己的电脑上调用 Windows 系统接口，完成鼠标移动、点击、键盘输入、截图识别等操作。它没有服务器端，没有账号体系，没有遥测统计。</p>
+  </div>
+
+  <h2><span>01</span>我们收集哪些信息</h2>
+  <p><strong>不收集任何个人信息。</strong></p>
+  <ul>
+    <li>不要求注册账号，不获取手机号、邮箱、身份证件等身份信息。</li>
+    <li>不采集设备标识、位置、通讯录、应用列表等设备信息。</li>
+    <li>不进行使用行为埋点、崩溃上报或任何形式的统计回传。</li>
+  </ul>
+
+  <h2><span>02</span>屏幕与界面数据的处理方式</h2>
+  <p>KeyPilot 需要读取屏幕画面和界面控件结构，才能定位按钮和输入框。这些数据<strong>仅在执行动作的瞬间于本机内存中处理</strong>：</p>
+  <ul>
+    <li>截取的屏幕画面只写入本机临时目录，用于即时分析，不发送到本机以外的任何位置。</li>
+    <li>界面控件树（UI Automation）读取结果只在本机进程间传递。</li>
+    <li>不建立屏幕内容的长期留存、归档或索引。</li>
+    <li>临时文件由操作系统临时目录机制管理，可随时手动删除。</li>
+  </ul>
+
+  <h2><span>03</span>鼠标、键盘与剪贴板</h2>
+  <p>KeyPilot 会在用户授权的前提下模拟鼠标和键盘操作，并可能读取或写入剪贴板：</p>
+  <ul>
+    <li>所有键鼠动作在本机通过系统接口执行，动作内容不上传。</li>
+    <li>剪贴板的读取和写入仅发生在当前会话、当前动作范围内，不做缓存和留存。</li>
+    <li>用户一旦移动真实鼠标或敲击键盘，KeyPilot 会立即让出控制权并作废未执行的指令。</li>
+  </ul>
+
+  <h2><span>04</span>网络连接</h2>
+  <p>KeyPilot 只监听本机回环地址 <code>127.0.0.1</code>（默认端口 47821），用于本机进程之间的通信：</p>
+  <ul>
+    <li>该服务不对外网开放，不接受来自局域网或互联网的连接。</li>
+    <li>除本机回环通信外，KeyPilot 不主动发起任何外部网络请求。</li>
+    <li>软件本身的下载与更新通过公开代码托管平台完成，该过程不携带任何用户数据。</li>
+  </ul>
+
+  <h2><span>05</span>数据存储与保留</h2>
+  <ul>
+    <li>KeyPilot 不建立用户数据档案，不保存操作历史。</li>
+    <li>本机仅保存程序文件与必要的运行配置，删除程序目录即可完全清除。</li>
+    <li>不存在云端备份、数据副本或异地存储。</li>
+  </ul>
+
+  <h2><span>06</span>第三方共享与转让</h2>
+  <p><strong>不共享、不转让、不出售。</strong>KeyPilot 不接入任何第三方统计分析、广告投放、数据经纪或 SDK 服务，因此不存在向第三方提供数据的情形。</p>
+
+  <h2><span>07</span>数据安全</h2>
+  <p>由于 KeyPilot 不采集也不传输用户数据，数据泄露的风险面被限制在本机内部。程序运行所需的系统权限由用户在操作系统中自行授予，用户可随时通过系统设置收回。</p>
+
+  <h2><span>08</span>未成年人</h2>
+  <p>KeyPilot 面向成年办公用户设计。由于本工具不收集任何个人信息，即使未成年人使用，也不涉及未成年人个人信息的收集与处理。监护人如不希望未成年人使用本工具，可通过操作系统的账户与权限设置进行限制。</p>
+
+  <h2><span>09</span>用户权利</h2>
+  <p>由于不存在服务端数据，用户对本机数据的完全控制权天然归属于用户本人：可随时停止使用、删除程序目录、清除临时文件、收回系统权限。无需向任何一方提交申请。</p>
+
+  <h2><span>10</span>政策变更</h2>
+  <p>本政策如有更新，将在本页面发布新版本并更新生效日期。涉及数据处理方式的实质性变化，会在版本更新说明中明确标注。</p>
+
+  <h2><span>11</span>联系我们</h2>
+  <p>对本政策有疑问，或发现任何与隐私相关的问题，可通过以下方式联系开发者：</p>
+  <ul>
+    <li>GitHub Issues：<a href="https://github.com/laolaoqi/keypilot/issues" target="_blank" rel="noopener">github.com/laolaoqi/keypilot/issues</a></li>
+  </ul>
+
+  <footer>
+    <p>KeyPilot 键鼠代驾 · 版权所有 © 2026 刘立齐，保留所有权利。</p>
+    <p>本政策自 2026 年 12 月 19 日起生效。</p>
+  </footer>
+
+</div>
+</body>
+</html>
