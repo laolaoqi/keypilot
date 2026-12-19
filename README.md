@@ -28,16 +28,21 @@ Windows 本机键鼠自动化服务。把一次点击、一段输入、一次跨
 
 ### 1. 安装
 
+选一条你能连通的：
+
 ```powershell
+# 主通道（GitHub Release）
 npm install -g https://github.com/laolaoqi/keypilot/releases/download/v1.0.0/keypilot-doubao-1.0.0.tgz
+
+# 国内镜像（GitHub 下载超时就用这条）
+npm install -g https://cdn.jsdelivr.net/gh/laolaoqi/keypilot@main/pkg/keypilot-doubao-1.0.0.tgz
 ```
 
 ### 2. 自检
 
 ```powershell
-keypilot --version
-keypilot daemon status
 keypilot list
+keypilot daemon status
 ```
 
 `list` 能列出 25 个工具就说明装好了。
