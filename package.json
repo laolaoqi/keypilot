@@ -1,0 +1,46 @@
+{
+  "name": "keypilot-doubao",
+  "version": "1.0.0",
+  "description": "KeyPilot 键鼠代驾 — 让 AI 操作本机鼠标键盘的常驻服务（双光标 / 借用即归还 / 过期作废）",
+  "type": "module",
+  "main": "kp.js",
+  "bin": {
+    "keypilot": "kp.js"
+  },
+  "files": [
+    "kp.js",
+    "kp-daemon.js",
+    "kp-perceive.js",
+    "kp-ghost.js",
+    "kp-ghost.cs",
+    "kp-ghost.exe",
+    "kp-mcp-shim.js",
+    "kp.ps1",
+    "kp.cmd",
+    "raise-admin.ps1",
+    "install-autostart.ps1",
+    "autostart-daemon.cmd",
+    "install-remote.ps1",
+    "kp-selfcheck.mjs",
+    "SKILL.md",
+    "README.md",
+    "LICENSE",
+    "engine/"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "os": [
+    "win32"
+  ],
+  "author": "刘立齐",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "computer-use",
+    "gui-automation",
+    "uiautomation",
+    "windows",
+    "mcp",
+    "doubao"
+  ]
+}

@@ -1,0 +1,9 @@
+node_modules/
+*.tgz
+_boot.log
+_d.log
+_d.out
+_d.err
+_probe.out
+_probe.err
+*.bak-*

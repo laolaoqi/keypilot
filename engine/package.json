@@ -1,0 +1,20 @@
+{
+  "name": "keypilot",
+  "version": "0.1.0",
+  "description": "KeyPilot - local computer-use MCP engine (keystroke & mouse control, screenshot, clipboard, app management) for Windows. Bun-free, node-only.",
+  "type": "module",
+  "license": "MIT",
+  "upstream": {
+    "project": "windows-computer-use-mcp",
+    "author": "hiphopanda",
+    "repo": "https://github.com/hiphopanda/windows-computer-use-mcp",
+    "license": "MIT",
+    "note": "Localized fork. Bun runtime APIs shimmed to Node via dist/bun-polyfill.js. Upstream MIT license retained in LICENSE.upstream."
+  },
+  "scripts": {
+    "start": "node dist/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
