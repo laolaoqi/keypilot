@@ -1,5 +1,6 @@
 node_modules/
 *.tgz
+!pkg/*.tgz
 _boot.log
 _d.log
 _d.out
