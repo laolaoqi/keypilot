@@ -6,6 +6,8 @@
 
 它作用于**任何能看见界面的软件**：老 OA、财务系统、医院 HIS、内网后台、十年前买的桌面客户端、装到一半的安装向导。这些系统没有 API、没有开放接口、也不会为你改一版。
 
+**▶ [观看 63 秒介绍视频](https://github.com/laolaoqi/keypilot/releases/download/v1.0.0/keypilot-intro.mp4)** — 中文旁白加字幕，1920×1080。同一文件也放在本仓库 [docs/keypilot-intro.mp4](./docs/keypilot-intro.mp4)。
+
 **Copyright (C) 2026 刘立齐 (LIU Liqi). All rights reserved.** 详见 [LICENSE](./LICENSE)。任何人可从本仓库免费下载安装自用，禁止另行分发安装包或对外分发修改版。
 
 ---
